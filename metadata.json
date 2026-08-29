@@ -1,0 +1,6 @@
+{
+  "name": "臺北市 YouBike 即時查詢",
+  "description": "即時查詢臺北市 YouBike 2.0 站點、可借車輛與空位數、行政區與關鍵字過濾",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
